@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İstanbul Hukuk Bürosu</title>
+<meta name="claude:search" content="Bir İstanbul hukuk bürosunun Türkçe ve İngilizce tanıtım web sitesi. Ziyaretçi büro profilini, uzmanlık alanlarını, avukatları, çalışma modelini, makaleleri ve iletişim bilgilerini okur; randevu talebini e-postayla iletebilir. Lacivert ve altın tonlarında, adalet terazisi çizimli açılış bölümü olan kurumsal bir avukatlık sitesi.">
+<meta name="description" content="İstanbul Hukuk Bürosu: 2004'ten bu yana kurumsal hukuk danışmanlığı ve uyuşmazlık çözümü.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a firm's public face, formal and calm
+   IDEA the firm's own printed profile: Istanbul letterhead in navy and gold
+   PICTURE fine gold line art on navy: scales of justice above layered Bosphorus waves
+   COLOUR white ground, navy #0f2340 fields, gold #b8913f accent, cool grey text
+   TYPE DM Serif Display headings + DM Sans text
+   LAYOUT laptop: title in the hero's upper left, skyline full-bleed beneath, figures strip under it; phone: stacked, skyline still in first screen */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1322);--ink:light-dark(#152030,#e7ecf3);--mute:light-dark(#566273,#9eabbd);--line:light-dark(#e1e6ec,#22304a);--soft:light-dark(#f4f6f9,#111c30);--navy:#0f2340;--navy2:#1c3a63;--gold:#b8913f;--gold2:#d9b45e;--goldink:light-dark(#8a6a26,#d9b45e)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+html[data-lang=tr] [lang=en],html[data-lang=en] [lang=tr]{display:none}
+a{color:inherit}
+h1,h2,h3.s{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;border-bottom:2px solid var(--gold);padding:0 max(5vw,16px)}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"DM Serif Display",Georgia,serif;font-size:17px;white-space:nowrap}
+.brand svg{width:34px;height:34px;flex:none}
+.links{display:flex;gap:22px;margin-left:auto;font-size:14.5px}
+.links a{text-decoration:none;color:#d5dce6}
+.links a:hover{color:var(--gold2)}
+.lang{display:flex;border:1px solid var(--gold);border-radius:4px;overflow:hidden;flex:none}
+.lang button{background:none;border:0;color:#d5dce6;font:600 13px "DM Sans",sans-serif;padding:6px 10px;cursor:pointer;min-height:32px}
+.lang button[aria-pressed=true]{background:var(--gold);color:var(--navy)}
+.hero{position:relative;background:#0f2340;color:#fff;overflow:hidden}
+.hero .txt{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) max(5vw,16px) 0}
+.hero h1{font-size:clamp(36px,5.2vw,64px);font-weight:400;max-width:12ch}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#d5dce6;max-width:40ch;margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:4px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--gold)}
+.btn.p{background:var(--gold);color:var(--navy)}
+.btn.p:hover{background:var(--gold2)}
+.btn.g{color:#fff}
+.btn.g:hover{background:rgba(255,255,255,.08)}
+.sky{position:relative;height:clamp(200px,30vw,380px);margin-top:-20px}
+.sky svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .deco{position:absolute;top:0;right:0;width:min(560px,60vw);height:auto;z-index:1;pointer-events:none}
+.figs{background:var(--navy);color:#fff;border-top:1px solid rgba(255,255,255,.12)}
+.figs .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));padding:22px max(5vw,16px)}
+.figs div div{padding:6px 18px;border-left:1px solid rgba(255,255,255,.15)}
+.figs div div:first-child{border-left:0;padding-left:0}
+.figs b{display:block;font:400 clamp(26px,3vw,36px) "DM Serif Display",Georgia,serif;color:var(--gold2)}
+.figs span{font-size:14px;color:#c4cdd9}
+.head{display:flex;align-items:baseline;gap:16px;margin-bottom:28px}
+.head h2{font-size:clamp(28px,3.4vw,40px);color:var(--ink)}
+.head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.about p{font-size:17px;max-width:62ch}
+.about p+p{margin-top:16px}
+.princ{display:grid;gap:12px}
+.princ div{border-left:3px solid var(--gold);background:var(--soft);padding:14px 18px}
+.princ h3{font-size:16px}
+.princ p{font-size:15px;color:var(--mute);margin:2px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(min-width:1100px){.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);border-top:3px solid var(--navy2);padding:20px;background:var(--bg)}
+:root[data-theme=dark] .card{border-top-color:var(--gold)}
+.ico{display:grid;place-items:center;width:48px;height:48px;border-radius:10px;background:var(--navy);margin-bottom:14px}
+.ico svg{width:26px;height:26px;fill:none;stroke:var(--gold2);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card:hover .ico{background:var(--navy2)}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p{font-size:15px;color:var(--mute)}
+.extra{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:15px}
+.extra b{margin-right:6px}
+.chip{border:1px solid var(--line);background:var(--soft);padding:6px 12px;border-radius:999px;font-size:14px}
+.alt{background:var(--soft)}
+.sect{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sect div{background:var(--bg);border:1px solid var(--line);padding:22px}
+.sect h3{font-size:18px;margin-bottom:8px}
+.sect p{font-size:15px;color:var(--mute)}
+.ppl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.person{display:flex;gap:18px;border:1px solid var(--line);border-top:3px solid var(--gold);padding:22px}
+.mono{flex:none;width:58px;height:58px;border-radius:50%;background:var(--navy);color:var(--gold2);display:grid;place-items:center;font:400 19px "DM Serif Display",Georgia,serif;border:2px solid var(--gold)}
+.person h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:18px}
+.role{color:var(--goldink);font-weight:600;font-size:14px;margin:2px 0 8px}
+.person dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:14.5px}
+.person dt{font-weight:600}
+.person dd{color:var(--mute)}
+.team{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:15px}
+.team b{margin-right:6px}
+.model{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.model div{padding:20px;border:1px solid var(--line);background:var(--bg)}
+.model h3{font-size:16px;margin-bottom:6px}
+.model p{font-size:15px;color:var(--mute)}
+.vals{margin-top:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:var(--navy);color:#d5dce6;border-bottom:3px solid var(--gold)}
+.vals div{padding:22px 24px;border-left:1px solid rgba(255,255,255,.12)}
+.vals div:first-child{border-left:0}
+.vals h3{color:var(--gold2);font-size:16px;margin-bottom:4px}
+.vals p{font-size:15px}
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.contact h2{font-size:clamp(30px,3.6vw,44px)}
+.contact .lead{color:#c4cdd9;font-size:17px;margin-top:12px;max-width:44ch}
+.info{display:grid;gap:16px;border-left:2px solid var(--gold);padding-left:24px}
+.info small{display:block;color:var(--gold2);font-weight:600;font-size:13px}
+.info a,.info span{font-size:17px;text-decoration:none;overflow-wrap:anywhere}
+.info a:hover{color:var(--gold2)}
+footer{background:#0a172b;color:#93a1b5;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.links a.rlink{color:var(--navy);background:var(--gold);padding:6px 12px;border-radius:4px;font-weight:600}
+.links a.rlink:hover{background:var(--gold2);color:var(--navy)}
+.navr{display:none;flex:none;margin-left:auto;font-size:13.5px;font-weight:600;text-decoration:none;color:var(--navy);background:var(--gold);padding:7px 12px;border-radius:4px;min-height:32px}
+.arts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.art{border:1px solid var(--line);border-top:3px solid var(--gold);padding:22px;background:var(--bg);display:flex;flex-direction:column;gap:8px}
+.art small{color:var(--goldink);font-weight:600;font-size:13px}
+.art h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:20px;line-height:1.2}
+.art p{font-size:15px;color:var(--mute)}
+.art a{margin-top:auto;color:var(--goldink);font-weight:600;font-size:14.5px}
+.empty{border:1px dashed var(--line);padding:28px;text-align:center;color:var(--mute);background:var(--soft)}
+.empty b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:20px;color:var(--ink);margin-bottom:4px}
+.rdv{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,64px);align-items:start}
+.rlead{font-size:16.5px;max-width:48ch}
+.rnote{margin-top:16px;font-size:15px;color:var(--mute);border-left:3px solid var(--gold);padding-left:14px}
+.rnote a{color:var(--goldink);font-weight:600;overflow-wrap:anywhere}
+#rform{display:grid;gap:14px;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--navy2);padding:clamp(18px,3vw,28px)}
+:root[data-theme=dark] #rform{border-top-color:var(--gold)}
+.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#rform label{display:grid;gap:5px;font-size:14px;font-weight:600}
+#rform input,#rform select,#rform textarea{font:16px "DM Sans",Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:10px 12px;min-height:46px;width:100%}
+#rform textarea{resize:vertical}
+#rform input:focus,#rform select:focus,#rform textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+#rform .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--mute)}
+#rform .chk input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px;accent-color:var(--gold)}
+#rform .btn{justify-self:start;cursor:pointer;font-family:inherit}
+.err{color:#b3261e;font-size:14px;min-height:0}
+.err:empty{display:none}
+.ok{color:var(--goldink);font-size:14.5px}
+@media(max-width:900px){.rdv{grid-template-columns:1fr}.navr{display:inline-flex;align-items:center}}
+@media(max-width:560px){.f2{grid-template-columns:1fr}}
+@media(max-width:900px){.links{display:none}.ppl{grid-template-columns:1fr}.about,.contact .wrap{grid-template-columns:1fr}.sect{grid-template-columns:1fr}}
+@media(max-width:720px){.ppl,.vals{grid-template-columns:1fr}.vals div{border-left:0;border-top:1px solid rgba(255,255,255,.12)}.vals div:first-child{border-top:0}.figs div div{border-left:0;padding-left:0}}
+@media(max-width:420px){.brand .bn{display:none}.person{flex-direction:column;gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="30" fill="#0f2340" stroke="#b8913f" stroke-width="2.5"/>
+    <g stroke="#d9b45e" stroke-width="2" fill="none" stroke-linecap="round"><line x1="32" y1="15" x2="32" y2="46"/><line x1="18" y1="22" x2="46" y2="22"/><line x1="18" y1="22" x2="13" y2="34"/><line x1="18" y1="22" x2="23" y2="34"/><line x1="46" y1="22" x2="41" y2="34"/><line x1="46" y1="22" x2="51" y2="34"/><line x1="25" y1="47" x2="39" y2="47"/></g>
+    <path d="M12 34h12a6 4 0 0 1-12 0zM40 34h12a6 4 0 0 1-12 0z" fill="#d9b45e"/><circle cx="32" cy="14.5" r="2" fill="#d9b45e"/>
+  </symbol>
+</svg>
+
+<header>
+  <nav class="nav" aria-label="Ana menü">
+    <a class="brand" href="#top"><svg><use href="#logo"/></svg><span class="bn"><span lang="tr">İstanbul Hukuk Bürosu</span><span lang="en">Istanbul Law Office</span></span></a>
+    <div class="links">
+      <a href="#hakkimizda"><span lang="tr">Hakkımızda</span><span lang="en">About</span></a>
+      <a href="#uzmanlik"><span lang="tr">Uzmanlık Alanları</span><span lang="en">Practice Areas</span></a>
+      <a href="#ekip"><span lang="tr">Ekibimiz</span><span lang="en">Our Team</span></a>
+      <a href="#calisma"><span lang="tr">Çalışma Modeli</span><span lang="en">How We Work</span></a>
+      <a href="#iletisim"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
+      <a href="#makaleler"><span lang="tr">Makaleler</span><span lang="en">Articles</span></a>
+      <a class="rlink" href="#randevu"><span lang="tr">Randevu Al</span><span lang="en">Book a Meeting</span></a>
+    </div>
+    <a class="navr" href="#randevu"><span lang="tr">Randevu Al</span><span lang="en">Book</span></a>
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button id="btn-tr" aria-pressed="true">TR</button><button id="btn-en" aria-pressed="false">EN</button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <svg class="deco" viewBox="0 0 600 300" preserveAspectRatio="xMaxYMin meet" aria-hidden="true"><g fill="#e3c27a"><circle cx="380" cy="60" r="1.4"/><circle cx="260" cy="40" r="1"/><circle cx="500" cy="110" r="1.2"/><circle cx="160" cy="80" r="1"/><circle cx="550" cy="40" r="1"/><circle cx="440" cy="150" r=".9"/><circle cx="330" cy="130" r="1"/></g><path d="M462 70 a30 30 0 1 0 22 50 a24 24 0 1 1 -22 -50z" fill="none" stroke="#e3c27a" stroke-width="1.6"/><g fill="none" stroke="#c9a24a" stroke-width="1.3" stroke-linecap="round"><path d="M180 200 q8 -6 16 0 q8 -6 16 0"/><path d="M240 175 q6 -5 12 0 q6 -5 12 0"/><path d="M320 220 q7 -5 14 0 q7 -5 14 0"/></g></svg>
+  <div class="txt">
+    <h1><span lang="tr">İstanbul Hukuk Bürosu</span><span lang="en">Istanbul Law Office</span></h1>
+    <p><span lang="tr">Kurumsal hukuk danışmanlığı ve uyuşmazlık çözümünde 2004’ten bu yana yanınızdayız.</span><span lang="en">Corporate legal advisory and dispute resolution since 2004.</span></p>
+    <div class="cta">
+      <a class="btn p" href="#iletisim"><span lang="tr">Bize ulaşın</span><span lang="en">Get in touch</span></a>
+      <a class="btn g" href="#uzmanlik"><span lang="tr">Uzmanlık alanlarımız</span><span lang="en">Our practice areas</span></a>
+    </div>
+  </div>
+  <div class="sky"><svg id="sky" viewBox="0 0 1440 380" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="1060" y1="40" x2="1060" y2="262"/><circle cx="1060" cy="32" r="7"/><path d="M930 82 Q1060 64 1190 82"/><path d="M930 82 L890 182 M930 82 L970 182 M1190 82 L1150 182 M1190 82 L1230 182"/><path d="M880 182 L980 182 Q930 222 880 182 Z M1140 182 L1240 182 Q1190 222 1140 182 Z"/><path d="M1020 262 L1100 262 L1110 282 L1010 282 Z M990 282 L1130 282"/></g><g fill="#e3c27a"><circle cx="930" cy="82" r="3"/><circle cx="1190" cy="82" r="3"/></g><g fill="none" stroke="#c9a24a" stroke-linecap="round"><path d="M-60 300 q30 -7 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="1.2" opacity=".7"/><path d="M-30 325 q30 -7 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="1" opacity=".5"/><path d="M-60 350 q30 -7 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width=".9" opacity=".32"/></g></svg></div>
+</section>
+
+<section class="figs" aria-label="Rakamlarla büro">
+  <div class="wrap">
+    <div><b>2004</b><span lang="tr">Kuruluş yılı</span><span lang="en">Founded</span></div>
+    <div><b>22+</b><span lang="tr">Yıllık kurumsal tecrübe</span><span lang="en">Years of practice</span></div>
+  </div>
+</section>
+
+<section class="band" id="hakkimizda">
+  <div class="wrap">
+    <div class="head"><h2><span lang="tr">Büro Profili &amp; Kurumsal Yaklaşım</span><span lang="en">Firm Profile &amp; Corporate Approach</span></h2></div>
+    <div class="about">
+      <div>
+        <p lang="tr"><b>İstanbul Hukuk Bürosu</b>, 2004 yılında İstanbul Barosu’na kayıtlı avukatlar tarafından kurulmuş; kurumsal yönetim ilkelerini derin hukuki öngörüyle birleştiren köklü bir hukuk ve danışmanlık bürosudur. Kurulduğumuz günden bu yana temel misyonumuz, tüzel ve gerçek kişi müvekkillerimizin ticari süreçlerinde ve her türlü hukuki, idari, cezai ve operasyonel risk alanında proaktif koruma sağlamak; uyuşmazlıkları henüz doğmadan önlemek ve ortaya çıkan ihtilaflarda stratejik, sonuç odaklı çözümler üretmektir.</p>
+        <p lang="tr">Büromuz, yirmi yılı aşkın meslek tecrübesi ve arabuluculuk alanındaki yetkinliğiyle, yargı mercileri önündeki davaların takibinin yanı sıra müzakere ve alternatif uyuşmazlık çözüm yolları kapsamındaki süreçlerde de müvekkillerini temsil etmektedir.</p>
+        <p lang="en"><b>Istanbul Law Office</b> is an established law and consultancy firm founded in 2004 by attorneys registered with the Istanbul Bar Association, combining corporate governance principles with deep legal foresight. Since our inception, our core mission has been to provide proactive protection for our corporate and individual clients across their commercial operations and every dimension of legal, administrative, criminal and operational risk, preventing disputes before they arise and delivering strategic, results-driven solutions whenever conflicts emerge.</p>
+        <p lang="en">Drawing on more than twenty years of professional experience and established expertise in mediation, the Firm represents its clients not only in proceedings before the courts but also in negotiation and alternative dispute resolution processes.</p>
+      </div>
+      <div class="princ" id="princ"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="uzmanlik">
+  <div class="wrap">
+    <div class="head"><h2><span lang="tr">Uzmanlık Alanlarımız</span><span lang="en">Practice Areas</span></h2></div>
+    <div class="grid" id="areas"></div>
+    <div class="extra"><b><span lang="tr">Tamamlayıcı hizmetler:</span><span lang="en">Complementary services:</span></b><span id="extra" style="display:contents"></span></div>
+  </div>
+</section>
+
+<section class="band" id="sektor">
+  <div class="wrap">
+    <div class="head"><h2><span lang="tr">Sektörel Deneyim</span><span lang="en">Sector Experience</span></h2></div>
+    <div class="sect" id="sect"></div>
+  </div>
+</section>
+
+<section class="band alt" id="ekip">
+  <div class="wrap">
+    <div class="head"><h2><span lang="tr">Kurucu Avukatlarımız</span><span lang="en">Our Founding Attorneys</span></h2></div>
+    <div class="ppl" id="ppl"></div>
+    <div class="team"><b><span lang="tr">Büro kadrosu (9 kişi):</span><span lang="en">Firm team (9 members):</span></b>
+      <span class="chip"><span lang="tr">2 Arabulucu Avukat</span><span lang="en">2 Mediator Attorneys</span></span>
+      <span class="chip"><span lang="tr">2 Avukat</span><span lang="en">2 Attorneys</span></span>
+      <span class="chip"><span lang="tr">4 Stajyer Avukat</span><span lang="en">4 Trainee Lawyers</span></span>
+      <span class="chip"><span lang="tr">1 Hukuk Katibi</span><span lang="en">1 Legal Clerk</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="calisma">
+  <div class="wrap">
+    <div class="head"><h2><span lang="tr">Kurumsal Çalışma Modelimiz</span><span lang="en">How We Work</span></h2></div>
+    <div class="model" id="model"></div>
+    <div class="vals" id="vals"></div>
+  </div>
+</section>
+
+<section class="band contact" id="iletisim">
+  <div class="wrap">
+    <div>
+      <h2><span lang="tr">İletişim</span><span lang="en">Contact</span></h2>
+      <p class="lead"><span lang="tr">Danışmanlık ihtiyaçlarınız ve görüşme talepleriniz için bize telefon veya e-posta ile ulaşabilirsiniz.</span><span lang="en">For advisory needs and meeting requests, reach us by phone or email.</span></p>
+      <div class="cta"><a class="btn p" href="mailto:istanbulhukukburosu2004@gmail.com"><span lang="tr">E-posta gönderin</span><span lang="en">Send an email</span></a><a class="btn g" href="tel:+902125727639"><span lang="tr">Arayın</span><span lang="en">Call us</span></a></div>
+    </div>
+    <div class="info">
+      <div><small><span lang="tr">Adres</span><span lang="en">Address</span></small><span>Yenimahalle Mah. General Kani Elites Sk. No:1, Karat Bakırköy Ofis, Kat:1 D:21, Bakırköy / İstanbul</span></div>
+      <div><small><span lang="tr">Telefon</span><span lang="en">Telephone</span></small><a href="tel:+902125727639">+90 (212) 572 76 39 (PBX)</a></div>
+      <div><small><span lang="tr">E-posta</span><span lang="en">Email</span></small><a href="mailto:istanbulhukukburosu2004@gmail.com">istanbulhukukburosu2004@gmail.com</a></div>
+      <div><small>Web</small><a href="https://istanbulhukuk2004.com">istanbulhukuk2004.com</a></div>
+      <div><small><span lang="tr">Baro sicili</span><span lang="en">Bar admission</span></small><span><span lang="tr">İstanbul 1 No’lu Barosu (2004)</span><span lang="en">Istanbul Bar Association No. 1 (2004)</span></span></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="makaleler">
+  <div class="wrap">
+    <div class="head"><h2><span lang="tr">Makalelerimiz</span><span lang="en">Our Articles</span></h2></div>
+    <div class="arts" id="arts"></div>
+  </div>
+</section>
+
+<section class="band alt" id="randevu">
+  <div class="wrap rdv">
+    <div>
+      <div class="head"><h2><span lang="tr">Randevu Al</span><span lang="en">Book an Appointment</span></h2></div>
+      <p class="rlead"><span lang="tr">Görüşme talebinizi bu form aracılığıyla iletebilirsiniz. Formu gönderdiğinizde, bilgileriniz e-posta programınızda hazır bir ileti olarak açılır; iletiyi göndermeniz yeterlidir. Talebiniz büromuz tarafından değerlendirilerek tarafınıza dönüş yapılacaktır.</span><span lang="en">You may submit your meeting request using this form. When you send it, your details open as a ready-to-send message in your email application; simply send that message. Our office will review your request and contact you.</span></p>
+      <p class="rnote"><span lang="tr">Talepler doğrudan şu adrese iletilir:</span><span lang="en">Requests are sent directly to:</span><br><a href="mailto:istanbulhukukburosu2004@gmail.com">istanbulhukukburosu2004@gmail.com</a></p>
+    </div>
+    <form id="rform" novalidate>
+      <div class="f2">
+        <label><span><span lang="tr">Ad Soyad</span><span lang="en">Full name</span> *</span><input id="r-ad" name="ad" autocomplete="name" required></label>
+        <label><span><span lang="tr">Telefon</span><span lang="en">Telephone</span> *</span><input id="r-tel" name="tel" type="tel" autocomplete="tel" required></label>
+      </div>
+      <label><span><span lang="tr">E-posta</span><span lang="en">Email</span></span><input id="r-mail" name="mail" type="email" autocomplete="email"></label>
+      <div class="f2">
+        <label><span><span lang="tr">Tercih edilen tarih</span><span lang="en">Preferred date</span></span><input id="r-tarih" name="tarih" type="date"></label>
+        <label><span><span lang="tr">Tercih edilen saat</span><span lang="en">Preferred time</span></span><select id="r-saat" name="saat"></select></label>
+      </div>
+      <label><span><span lang="tr">Görüşme şekli</span><span lang="en">Meeting format</span></span><select id="r-sekil" name="sekil"></select></label>
+      <label><span><span lang="tr">Konu</span><span lang="en">Subject</span></span><select id="r-konu" name="konu"></select></label>
+      <label><span><span lang="tr">Kısa açıklama</span><span lang="en">Brief description</span></span><textarea id="r-not" name="not" rows="4"></textarea></label>
+      <label class="chk"><input id="r-kvkk" type="checkbox" required><span><span lang="tr">Kişisel verilerimin, randevu talebimin değerlendirilmesi amacıyla işlenmesine onay veriyorum. *</span><span lang="en">I consent to my personal data being processed for the purpose of evaluating my appointment request. *</span></span></label>
+      <p class="err" id="r-err" role="alert"></p>
+      <button class="btn p" type="submit"><span lang="tr">Randevu talebini gönder</span><span lang="en">Send appointment request</span></button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 <span lang="tr">İstanbul Hukuk Bürosu</span><span lang="en">Istanbul Law Office</span></span>
+    <span lang="tr">Bu sitedeki içerik genel bilgilendirme amaçlıdır, hukuki görüş niteliği taşımaz.</span>
+    <span lang="en">Content on this site is for general information and does not constitute legal advice.</span>
+  </div>
+</footer>
+
+<script>
+{
+const P=[["Önleyici Hukuk Danışmanlığı","Sözleşme ve iç süreçlerde riskleri önceden analiz ederek maliyetli dava süreçlerinin önüne geçiyoruz.","Preventive Legal Counsel","Proactive contract and compliance reviews that prevent costly litigation before it arises."],
+["Çözüm ve Sonuç Odaklı Temsil","Ticari gerçeklikten kopmadan, şirketin nakit akışını ve itibarını koruyan stratejik hukuk yönetimi.","Solution-Oriented Representation","Strategic legal management aligned with commercial reality, protecting cash flow and reputation."],
+["Şeffaf ve Düzenli Raporlama","Dava, icra ve danışmanlık süreçlerini kurumsal standartlarda periyodik raporlarla paylaşıyoruz.","Transparent Reporting","Periodic, structured reports on litigation, enforcement and advisory work."],
+["Arabuluculuk & Müzakere Gücü","Arabulucu ortaklarımızla uyuşmazlıkları hızlı, gizli ve ticari ilişkileri koruyarak çözüyoruz.","Mediation & Negotiation","Certified mediator partners resolve disputes swiftly and confidentially while preserving business ties."]];
+const A=[["Şirketler ve Ticaret Hukuku","Genel kurul ve yönetim kurulu süreçleri, esas sözleşme revizyonları ve kurumsal yönetim uyumu.","Corporate & Commercial Law","General assembly and board processes, articles of association and corporate governance compliance."],
+["Sözleşme Yönetimi","Tedarik, üretim, distribütörlük, bayilik, hizmet ve gizlilik (NDA) sözleşmelerinin hazırlanması, müzakeresi ve risk analizi.","Contract Management","Drafting, negotiation and risk analysis of supply, manufacturing, distributorship, dealership, service and NDA agreements."],
+["İş ve Sosyal Güvenlik Hukuku","İş sözleşmeleri, iç yönetmelikler, fesih ve ikale süreçleri, İSG uyumu; işçilik uyuşmazlıklarında arabuluculuk ve dava temsili.","Labor & Social Security Law","Employment contracts, workplace policies, termination, OHS compliance; labor mediation and litigation."],
+["Vergi Hukuku","Vergi incelemelerinde danışmanlık, uzlaşma başvuruları, vergi uyuşmazlıkları ve vergi mahkemelerinde dava takibi.","Tax Law","Tax audit advisory, settlement applications, tax disputes and representation before tax courts."],
+["Dava ve Uyuşmazlık Çözümü","Ticaret, iş, tüketici ve idare mahkemeleri nezdindeki kurumsal davaların stratejik planlaması ve temsili.","Litigation & Dispute Resolution","Strategic planning and representation before commercial, labor, consumer and administrative courts."],
+["Ceza Hukuku","Ekonomik ve ticari suçlar, şirket yöneticilerinin cezai sorumluluğu; soruşturma ve kovuşturmada müdafilik ve vekillik.","Criminal Law","White-collar offenses and executive criminal liability; defense in investigation and prosecution."],
+["Gayrimenkul Hukuku","Ticari kira sözleşmeleri, fabrika ve depo tahsisleri, ayni hak tesisi, tapu işlemleri ve gayrimenkul uyuşmazlıkları.","Real Estate Law","Commercial leases, plant and warehouse allocations, real rights, title deed transactions and property disputes."],
+["Birleşme ve Devralmalar","Hukuki durum tespiti (due diligence), hisse devir sözleşmeleri, ortak girişim yapıları ve kapanış süreçleri.","Mergers & Acquisitions","Legal due diligence, share purchase agreements, joint venture structuring and closing."],
+["Fikri Mülkiyet Hukuku","Marka, patent ve endüstriyel tasarım tescilleri, lisans sözleşmeleri, haksız rekabet ve tecavüz davaları.","Intellectual Property Law","Trademark, patent and industrial design registration, licensing, unfair competition and infringement litigation."],
+["İcra ve İflas Hukuku","Ticari alacakların takibi, ilamlı/ilamsız icra, haciz ve teminat yönetimi; konkordato ve iflasta alacaklı temsili.","Enforcement & Bankruptcy Law","Receivables collection, enforcement and collateral management; creditor representation in insolvency."]];
+const X=[["Rekabet Hukuku","Competition Law"],["KVKK ve Uyum","Data Protection & Compliance"],["Tüketici Hukuku","Consumer Law"],["Arabuluculuk","Mediation & ADR"]];
+const S=[["Makine Sanayi & Endüstriyel Üretim","Üretim, tedarik zinciri, distribütörlük ve teknik servis sözleşmeleri; yüksek hacimli alacak takibi, İSG uyumu ve tesis kaynaklı iş hukuku süreçleri.","Machinery & Industrial Manufacturing","Manufacturing, supply chain, distributorship and technical service agreements; high-volume debt recovery, OHS compliance and plant-level employment matters."],
+["Tekstil & Hazır Giyim","Yurt içi ve yurt dışı satış sözleşmeleri, fason üretim anlaşmaları, marka ve tasarım koruması, yoğun istihdama özgü iş hukuku danışmanlığı.","Textile & Apparel","Domestic and cross-border sales contracts, contract manufacturing, trademark and design protection, workforce-intensive employment advisory."],
+["Lojistik & Taşımacılık","Taşıma, depolama ve lojistik hizmet sözleşmeleri, CMR/navlun uyuşmazlıkları, tedarik zinciri risk yönetimi, filo ve saha operasyonlarında iş hukuku.","Logistics & Transportation","Freight, warehousing and logistics agreements, CMR/carriage disputes, supply chain risk management and employment matters for fleet and field operations."]];
+const M="Marmara Üniversitesi Hukuk Fakültesi (2002)",ME="Marmara University Faculty of Law (2002)";
+const T=[["Arb. Av. Nilüfer Kartal Ergün","Nilüfer Kartal Ergün","NK","Avukat · Arabulucu","Attorney at Law · Certified Mediator",M,ME,"Ticaret ve Sözleşmeler Hukuku, İş Hukuku, Arabuluculuk","Commercial & Contract Law, Employment Law, Mediation"],
+["Arb. Av. Özlem F. Altun Akyol","Özlem F. Altun Akyol","ÖA","Avukat · Arabulucu","Attorney at Law · Certified Mediator","Selçuk Üniversitesi Hukuk Fakültesi (2002)","Selçuk University Faculty of Law (2002)","Ceza Hukuku, Ticaret ve Sözleşmeler Hukuku, İş Hukuku, Arabuluculuk","Criminal Law, Commercial & Contract Law, Employment Law, Mediation"]];
+const W=[["Tek İrtibat Ortağı","Her dosya için belirlenen sorumlu ortak; hukuk departmanınızla tek kanaldan, hızlı iletişim.","Single Relationship Partner","A designated responsible partner per matter; one fast channel to your legal department."],
+["Periyodik Raporlama","Dava, icra ve danışmanlık portföyünün risk, süre ve bütçe bilgisiyle düzenli raporlanması.","Periodic Reporting","Regular reporting on litigation, enforcement and advisory work with risk, timeline and budget."],
+["Şeffaf Ücretlendirme","Aylık sabit danışmanlık, dosya bazlı veya saatlik ücret modelleri; önceden onaylanan bütçe.","Transparent Fees","Monthly retainer, per-matter or hourly models; budgets approved in advance."],
+["Çıkar Çatışması Kontrolü","Her yeni dosya öncesi çatışma taraması ve tam bağımsızlık.","Conflict Checks","Conflict screening before every new matter, and full independence."],
+["Arabuluculuk & Müzakere","İş ve ticari uyuşmazlıkların hızlı, gizli ve ilişkiyi koruyan çözümü.","Mediation & Negotiation","Fast, confidential, relationship-preserving resolution of disputes."]];
+const V=[["Tek Noktadan Yönetim","Şirketler, iş, sözleşme ve icra süreçlerinin tek merkezden koordinasyonu.","Single-Point Coordination","Corporate, employment, contract and enforcement matters managed from one center."],
+["Çift Dilli Çalışma","Türkçe ve İngilizce sözleşme, yazışma ve raporlama.","Bilingual Delivery","Turkish and English drafting, correspondence and reporting."],
+["Gizlilik & Etik","KVKK ve Avukatlık Meslek Kuralları çerçevesinde tam gizlilik.","Confidentiality & Ethics","Full confidentiality under KVKK and Turkish Bar professional rules."]];
+const IC=[
+'<path d="M4 21V7l8-4 8 4v14"/><path d="M2 21h20"/><path d="M9 21v-5h6v5"/><path d="M8 10h.01M12 10h.01M16 10h.01M8 13.5h.01M16 13.5h.01"/>',
+'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/>',
+'<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.2c2.9.3 5 2.6 5 5.8"/>',
+'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8.5 17.5l7-7"/><circle cx="9" cy="11.5" r="1.2"/><circle cx="15" cy="16.5" r="1.2"/>',
+'<path d="M14.5 3.5l6 6"/><path d="M11 7l6 6"/><path d="M12.75 5.25l-4.5 4.5 6 6 4.5-4.5"/><path d="M10 12l-7 7"/><path d="M13 21h8"/>',
+'<path d="M12 3l8 3v6c0 4.6-3.4 8.3-8 9-4.6-.7-8-4.4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+'<path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><circle cx="12" cy="13" r="2"/><path d="M12 15v3"/>',
+'<path d="M2 12l4-4 4 3 3-2"/><path d="M22 12l-4-4-5 3.5c-.8.6-.8 1.7 0 2.3.6.5 1.5.5 2.1 0L17 12"/><path d="M6 8v6l5 4c.7.5 1.6.4 2.1-.2l4.9-5.8"/>',
+'<circle cx="12" cy="12" r="9"/><path d="M10 16V8h3a2.5 2.5 0 0 1 0 5h-3"/><path d="M13 13l2.5 3"/>',
+'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><path d="M7 15h4"/><path d="M16 3v3M8 3v3"/>'];
+const two=(tr,en,tag="span")=>`<${tag} lang="tr">${tr}</${tag}><${tag} lang="en">${en}</${tag}>`;
+const $=id=>document.getElementById(id);
+$("princ").innerHTML=P.map(r=>`<div><h3>${two(r[0],r[2])}</h3>${two(r[1],r[3],"p")}</div>`).join("");
+$("areas").innerHTML=A.map((r,i)=>`<article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[i]}</svg></span><h3>${two(r[0],r[2])}</h3>${two(r[1],r[3],"p")}</article>`).join("");
+$("extra").innerHTML=X.map(r=>`<span class="chip">${two(r[0],r[1])}</span>`).join("");
+$("sect").innerHTML=S.map(r=>`<div><h3 class="s">${two(r[0],r[2])}</h3>${two(r[1],r[3],"p")}</div>`).join("");
+$("ppl").innerHTML=T.map(r=>`<article class="person"><div class="mono">${r[2]}</div><div><h3>${two(r[0],r[1])}</h3><div class="role">${two(r[3],r[4])}</div><dl><dt>${two("Eğitim","Education")}</dt><dd>${two(r[5],r[6])}</dd><dt>${two("Baro","Bar")}</dt><dd>${two("İstanbul 1 No’lu Barosu (2004)","Istanbul Bar Association No. 1 (2004)")}</dd><dt>${two("Dil","Languages")}</dt><dd>${two("Türkçe, İngilizce","Turkish, English")}</dd><dt>${two("Odak","Focus")}</dt><dd>${two(r[7],r[8])}</dd></dl></div></article>`).join("");
+$("model").innerHTML=W.map(r=>`<div><h3>${two(r[0],r[2])}</h3>${two(r[1],r[3],"p")}</div>`).join("");
+$("vals").innerHTML=V.map(r=>`<div><h3>${two(r[0],r[2])}</h3>${two(r[1],r[3],"p")}</div>`).join("");
+
+/* Makaleler: yeni makale eklemek için bu listeye satır ekleyin:
+   ["Tarih","Başlık (TR)","Özet (TR)","Title (EN)","Summary (EN)","bağlantı (isteğe bağlı)"] */
+const MAK=[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+$("arts").innerHTML=MAK.length?MAK.map(r=>`<article class="art"><small>${esc(r[0])}</small><h3>${two(esc(r[1]),esc(r[3]))}</h3>${two(esc(r[2]),esc(r[4]),"p")}${r[5]?`<a href="${esc(r[5])}">${two("Devamını oku","Read more")}</a>`:""}</article>`).join(""):`<div class="empty">${two("<b>Makalelerimiz yakında yayımlanacaktır.</b>Güncel mevzuat ve içtihat değerlendirmelerimizi bu bölümde paylaşacağız.","<b>Our articles will be published soon.</b>We will share our commentary on current legislation and case law in this section.","div")}</div>`;
+
+const RMAIL="istanbulhukukburosu2004@gmail.com";
+const SAAT=["09:00","10:00","11:00","12:00","13:00","14:00","15:00","16:00","17:00"];
+const SEKIL=[["Büroda yüz yüze görüşme","In-person at our office"],["Telefon görüşmesi","Telephone call"],["Online görüntülü görüşme","Online video call"]];
+const opt=(v,tr,en)=>`<option value="${esc(v)}" data-tr="${esc(tr)}" data-en="${esc(en)}">${esc(tr)}</option>`;
+$("r-saat").innerHTML=opt("","Seçiniz","Select")+SAAT.map(s=>opt(s,s,s)).join("");
+$("r-sekil").innerHTML=SEKIL.map(s=>opt(s[0],s[0],s[1])).join("");
+$("r-konu").innerHTML=opt("","Seçiniz","Select")+A.map(r=>opt(r[0],r[0],r[2])).join("")+opt("Diğer","Diğer","Other");
+const fixOpts=l=>document.querySelectorAll("#rform option").forEach(o=>o.textContent=o.dataset[l]);
+const d=new Date(),pad=n=>String(n).padStart(2,"0");
+$("r-tarih").min=`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+$("rform").addEventListener("submit",e=>{
+  e.preventDefault();
+  const L=document.documentElement.dataset.lang==="en",v=id=>$(id).value.trim(),err=$("r-err");
+  if(!v("r-ad")||!v("r-tel")){err.textContent=L?"Please enter your full name and telephone number.":"Lütfen adınızı soyadınızı ve telefon numaranızı yazınız.";return}
+  if(!$("r-kvkk").checked){err.textContent=L?"Please confirm the consent statement.":"Lütfen onay kutusunu işaretleyiniz.";return}
+  err.textContent="";
+  let tarih=v("r-tarih");if(tarih){const[y,m,g]=tarih.split("-");tarih=`${g}.${m}.${y}`}
+  const body=["Randevu Talebi","","Ad Soyad: "+v("r-ad"),"Telefon: "+v("r-tel"),"E-posta: "+(v("r-mail")||"-"),"Tercih edilen tarih: "+(tarih||"-"),"Tercih edilen saat: "+(v("r-saat")||"-"),"Görüşme şekli: "+v("r-sekil"),"Konu: "+(v("r-konu")||"-"),"","Açıklama:",v("r-not")||"-","","Kişisel verilerin işlenmesine onay verilmiştir."].join("\n");
+  location.href=`mailto:${RMAIL}?subject=${encodeURIComponent("Randevu Talebi – "+v("r-ad"))}&body=${encodeURIComponent(body)}`;
+  let ok=$("rform").querySelector(".ok");if(!ok){ok=document.createElement("p");ok.className="ok";$("rform").append(ok)}
+  ok.textContent=L?`Your email application should now open with the request ready; please send it. If nothing opens, write to ${RMAIL}.`:`E-posta programınız talebiniz hazır şekilde açılmış olmalı; lütfen iletiyi gönderiniz. Açılmadıysa ${RMAIL} adresine yazabilirsiniz.`;
+});
+
+const setLang=l=>{document.documentElement.dataset.lang=l;document.documentElement.lang=l;document.title=l==="tr"?"İstanbul Hukuk Bürosu":"Istanbul Law Office";$("btn-tr").setAttribute("aria-pressed",l==="tr");$("btn-en").setAttribute("aria-pressed",l==="en");try{localStorage.setItem("ihb-lang",l)}catch(e){};fixOpts(l)};
+$("btn-tr").onclick=()=>setLang("tr");$("btn-en").onclick=()=>setLang("en");
+let saved=null;try{saved=localStorage.getItem("ihb-lang")}catch(e){}
+if(saved)setLang(saved);
+
+}
+</script>
+</body>
+</html>
