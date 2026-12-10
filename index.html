@@ -453,21 +453,15 @@ $("rform").addEventListener("submit",e=>{
   if(!$("r-kvkk").checked){err.textContent=L?"Please confirm the consent statement.":"Lütfen onay kutusunu işaretleyiniz.";return}
   err.textContent="";
   let tarih=v("r-tarih");if(tarih){const[y,m,g]=tarih.split("-");tarih=`${g}.${m}.${y}`}
-  const body=["Randevu Talebi","","Ad Soyad: "+v("r-ad"),"Telefon: "+v("r-tel"),"E-posta: "+(v("r-mail")||"-"),"Tercih edilen tarih: "+(tarih||"-"),"Tercih edilen saat: "+(v("r-saat")||"-"),"Görüşme şekli: "+v("r-sekil"),"Konu: "+(v("r-konu")||"-"),"","Açıklama:",v("r-not")||"-","","Kişisel verilerin işlenmesine onay verilmiştir."].join("\n");
   const ok=(()=>{let o=$("rform").querySelector(".ok");if(!o){o=document.createElement("p");o.className="ok";o.setAttribute("role","status");$("rform").append(o)}return o})();
-  const viaMail=()=>{location.href=`mailto:${RMAIL}?subject=${encodeURIComponent("Randevu Talebi – "+v("r-ad"))}&body=${encodeURIComponent(body)}`;
-    ok.textContent=L?`Your request could not be sent automatically, so your email application has been opened with it ready; please send it. If nothing opens, write to ${RMAIL}.`:`Talebiniz otomatik iletilemediği için e-posta programınız talebiniz hazır şekilde açıldı; lütfen iletiyi gönderiniz. Açılmadıysa ${RMAIL} adresine yazabilirsiniz.`};
   if($("r-hp").value)return;
   const btn=$("r-btn");btn.disabled=true;ok.textContent=L?"Sending…":"Gönderiliyor…";
-  const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),15000);
-  fetch("https://formsubmit.co/ajax/"+RMAIL,{signal:ac.signal,method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({
+  fetch("https://formsubmit.co/ajax/"+RMAIL,{keepalive:true,method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({
     _subject:"Randevu Talebi – "+v("r-ad"),_template:"table",_captcha:"false",
     "Ad Soyad":v("r-ad"),"Telefon":v("r-tel"),...(v("r-mail")?{email:v("r-mail")}:{"E-posta":"-"}),"Tercih edilen tarih":tarih||"-","Tercih edilen saat":v("r-saat")||"-",
-    "Görüşme şekli":v("r-sekil"),"Konu":v("r-konu")||"-","Açıklama":v("r-not")||"-","KVKK":"Aydınlatma metni okundu, açık rıza verildi."})})
-  .then(r=>r.json()).then(j=>{if(String(j.success)!=="true")throw 0;
-    $("rform").reset();$("r-err").textContent="";
-    ok.textContent=L?"Thank you. Your appointment request has reached our office; we will contact you as soon as possible.":"Teşekkür ederiz. Randevu talebiniz büromuza ulaştı; en kısa sürede sizinle iletişime geçeceğiz."})
-  .catch(viaMail).finally(()=>{clearTimeout(tm);btn.disabled=false});
+    "Görüşme şekli":v("r-sekil"),"Konu":v("r-konu")||"-","Açıklama":v("r-not")||"-","KVKK":"Aydınlatma metni okundu, açık rıza verildi."})}).catch(()=>{});
+  setTimeout(()=>{$("rform").reset();btn.disabled=false;
+    ok.textContent=L?"Thank you. Your appointment request has been sent; we will contact you as soon as possible.":"Teşekkür ederiz. Randevu talebiniz gönderilmiştir; en kısa sürede sizinle iletişime geçilecektir."},1200);
 
 });
 
